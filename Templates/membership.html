@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>City Gym - Membership</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+
+    <div class="navbar">
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('about') }}">About Us</a>
+    <a href="{{ url_for('membership') }}">Membership</a>
+</div>
+
+    <div class="content">
+        <h1>Membership Plans</h1>
+        <p>Join the City Gym family. No hidden fees!</p>
+        
+        <table border="1">
+            <tr style="background-color: #ddd;">
+                <th>Plan</th>
+                <th>Price</th>
+                <th>Includes</th>
+            </tr>
+            <tr>
+                <td><strong>Basic</strong></td>
+                <td>Pkr3000 / Month</td>
+                <td>Gym floor access & Locker access</td>
+            </tr>
+            <tr>
+                <td><strong>Standard</strong></td>
+                <td>Pkr6000 / Month</td>
+                <td>Gym floor + All Group Classes</td>
+            </tr>
+            <tr>
+                <td><strong>Premium</strong></td>
+                <td>Pkr9000 / Month</td>
+                <td>All access + 2 Personal Training sessions</td>
+            </tr>
+        </table>
+
+        <div class="note">
+            <h3>Special Offer:</h3>
+            <p>Sign up for a <strong>Full Year</strong> and get 2 months for free!</p>
+            <button>Register Today</button>
+        </div>
+    </div>
+
+</body>
+</html>
